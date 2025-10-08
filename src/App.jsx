@@ -1,7 +1,8 @@
 import './App.css'
 import Footer from './components/Footer/Footer'
 import Getaways from './components/Getaways/Getaways'
-import Main from './components/Main/Main'
+import Category from './components/Main/Category'
+import HotelDetails from './components/Main/HotelDetails'
 import Navbar from './components/Navbar/Navbar'
 
 function App() {
@@ -9,7 +10,8 @@ function App() {
   return (
     <>
       <Navbar></Navbar>
-      <Main></Main>
+      <Category></Category>
+      <HotelDetails></HotelDetails>
       <Getaways></Getaways>
       <Footer></Footer>
     </>
