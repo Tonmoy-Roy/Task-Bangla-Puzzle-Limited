@@ -46,10 +46,10 @@ const Navbar = () => {
                                 >
                                     {item.icon}
                                     <span>{item.label}</span>
-                                    {/* Show badge if exists */}
+                                    {/* Show badge if exists
                                     {item.badge && (
                                         <div className="badge badge-secondary text-xs">{item.badge}</div>
-                                    )}
+                                    )} */}
                                 </a>
                             </li>
                         ))}

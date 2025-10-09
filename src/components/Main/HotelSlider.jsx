@@ -21,7 +21,7 @@ const HotelSlider = ({ title, hotels }) => {
     <div className="mb-8">
       {/* Title + Arrows */}
       <div className="md:flex justify-between mb-3">
-        <p className="text-start ml-[3vw] font-bold text-lg">{title}</p>
+        <p className="text-start ml-[3vw] font-bold text-lg md:flex"><span>{title}</span><span className="mt-1"><IoIosArrowForward /></span></p>
         <div className="flex gap-2 mr-[3vw]">
           <button
             onClick={handlePrev}

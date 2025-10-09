@@ -1,0 +1,238 @@
+[
+    {
+        "city": "Albuquerque",
+        "state": "New Mexico"
+    },
+    {
+        "city": "Los Angeles",
+        "state": "California"
+    },
+    {
+        "city": "New York",
+        "state": "New York"
+    },
+    {
+        "city": "Chicago",
+        "state": "Illinois"
+    },
+    {
+        "city": "Houston",
+        "state": "Texas"
+    },
+    {
+        "city": "Phoenix",
+        "state": "Arizona"
+    },
+    {
+        "city": "Philadelphia",
+        "state": "Pennsylvania"
+    },
+    {
+        "city": "San Antonio",
+        "state": "Texas"
+    },
+    {
+        "city": "San Diego",
+        "state": "California"
+    },
+    {
+        "city": "Dallas",
+        "state": "Texas"
+    },
+    {
+        "city": "San Jose",
+        "state": "California"
+    },
+    {
+        "city": "Austin",
+        "state": "Texas"
+    },
+    {
+        "city": "Jacksonville",
+        "state": "Florida"
+    },
+    {
+        "city": "Fort Worth",
+        "state": "Texas"
+    },
+    {
+        "city": "Columbus",
+        "state": "Ohio"
+    },
+    {
+        "city": "Charlotte",
+        "state": "North Carolina"
+    },
+    {
+        "city": "Indianapolis",
+        "state": "Indiana"
+    },
+    {
+        "city": "Seattle",
+        "state": "Washington"
+    },
+    {
+        "city": "Denver",
+        "state": "Colorado"
+    },
+    {
+        "city": "Washington",
+        "state": "District of Columbia"
+    },
+    {
+        "city": "Boston",
+        "state": "Massachusetts"
+    },
+    {
+        "city": "El Paso",
+        "state": "Texas"
+    },
+    {
+        "city": "Detroit",
+        "state": "Michigan"
+    },
+    {
+        "city": "Nashville",
+        "state": "Tennessee"
+    },
+    {
+        "city": "Memphis",
+        "state": "Tennessee"
+    },
+    {
+        "city": "Portland",
+        "state": "Oregon"
+    },
+    {
+        "city": "Oklahoma City",
+        "state": "Oklahoma"
+    },
+    {
+        "city": "Las Vegas",
+        "state": "Nevada"
+    },
+    {
+        "city": "Louisville",
+        "state": "Kentucky"
+    },
+    {
+        "city": "Baltimore",
+        "state": "Maryland"
+    },
+    {
+        "city": "Milwaukee",
+        "state": "Wisconsin"
+    },
+    {
+        "city": "Tucson",
+        "state": "Arizona"
+    },
+    {
+        "city": "Fresno",
+        "state": "California"
+    },
+    {
+        "city": "Sacramento",
+        "state": "California"
+    },
+    {
+        "city": "Mesa",
+        "state": "Arizona"
+    },
+    {
+        "city": "Kansas City",
+        "state": "Missouri"
+    },
+    {
+        "city": "Atlanta",
+        "state": "Georgia"
+    },
+    {
+        "city": "Long Beach",
+        "state": "California"
+    },
+    {
+        "city": "Colorado Springs",
+        "state": "Colorado"
+    },
+    {
+        "city": "Raleigh",
+        "state": "North Carolina"
+    },
+    {
+        "city": "Miami",
+        "state": "Florida"
+    },
+    {
+        "city": "Virginia Beach",
+        "state": "Virginia"
+    },
+    {
+        "city": "Omaha",
+        "state": "Nebraska"
+    },
+    {
+        "city": "Oakland",
+        "state": "California"
+    },
+    {
+        "city": "Minneapolis",
+        "state": "Minnesota"
+    },
+    {
+        "city": "Tulsa",
+        "state": "Oklahoma"
+    },
+    {
+        "city": "Wichita",
+        "state": "Kansas"
+    },
+    {
+        "city": "New Orleans",
+        "state": "Louisiana"
+    },
+    {
+        "city": "Arlington",
+        "state": "Texas"
+    },
+    {
+        "city": "Tampa",
+        "state": "Florida"
+    },
+    {
+        "city": "Bakersfield",
+        "state": "California"
+    },
+    {
+        "city": "Aurora",
+        "state": "Colorado"
+    },
+    {
+        "city": "Honolulu",
+        "state": "Hawaii"
+    },
+    {
+        "city": "Anaheim",
+        "state": "California"
+    },
+    {
+        "city": "Santa Ana",
+        "state": "California"
+    },
+    {
+        "city": "Corpus Christi",
+        "state": "Texas"
+    },
+    {
+        "city": "Riverside",
+        "state": "California"
+    },
+    {
+        "city": "Lexington",
+        "state": "Kentucky"
+    },
+    {
+        "city": "Stockton",
+        "state": "California"
+    }
+]
