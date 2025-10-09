@@ -1,4 +1,12 @@
 import { useEffect, useState } from "react";
+import Footer from "../Footer/Footer";
+import icon from "../../assets/1211-hl-icon.png"
+import { PiDot } from "react-icons/pi";
+import { RiGlobalLine } from "react-icons/ri";
+import { FaFacebook } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
+import { FaInstagram } from "react-icons/fa";
+
 
 const Getaways = () => {
     const [activeTab, setActiveTab] = useState('salad');
@@ -11,14 +19,14 @@ const Getaways = () => {
     }, [])
 
     return (
-        <div>
+        <div className="bg-gray-50">
             <p className="font-semibold text-2xl text-start ml-[3vw] mb-3">Inspiration for future getaways</p>
-            <div className="tabs tabs-border flex mb-8 ml-[2vw]">
+            <div className="tabs tabs-border flex mb-20 ml-[2vw]">
                 <input
                     type="radio" className="tab font-semibold mb-3" aria-label="Travel tips & inspiration"
                     checked={activeTab === 'salad'} onChange={() => setActiveTab('salad')}
                 />
-                <div role="tabpanel" className="tab-content bg-base-100 text-start ml-[1vw]">
+                <div role="tabpanel" className="tab-content bg-base-100 text-start ml-[1vw] bg-gray-50">
                     <div className="md:flex">
                         <div className="mr-10 md:w-[15vw]">
                             <p className="font-semibold text-sm">Family travel hub</p>
@@ -56,7 +64,7 @@ const Getaways = () => {
                     checked={activeTab === 'pizza'} onChange={() => setActiveTab('pizza')}
                 />
                 <div role="tabpanel" className="tab-content bg-base-100 text-start ml-[1vw]">
-                    <div className="grid grid-cols-6 gap-5">
+                    <div className="grid grid-cols-6 gap-5 bg-gray-50">
                         {
                             city.map(city => (
                                 <div>
@@ -68,7 +76,27 @@ const Getaways = () => {
                     </div>
                 </div>
             </div>
-            <div className="min-h-screen"></div>
+            <Footer></Footer>
+            <div className="divider"></div>
+            <div className="md:flex justify-between">
+                <div className="md:flex">
+                    <p className=" md:flex"><span>© 2025 Airbnb, Inc.</span> <span className="mt-[1vh]"><PiDot /></span></p>
+                    <p className="md:flex">Terms <span className="mt-[1vh]"><PiDot /></span></p>
+                    <p className="md:flex">Sitemap <span className="mt-[1vh]"><PiDot /></span></p>
+                    <p className="md:flex">Privacy <span className="mt-[1vh]"><PiDot /></span></p>
+                    <p className="md:flex">Your Privacy Choices <span className="mt-[1vh]"><PiDot /></span></p>
+                    <img className="md:h-[4vh] ms:w-[4vw]" src={icon} alt="" />
+                </div>
+                <div className="md:flex font-semibold">
+                    <button className="text-xl mr-5"><RiGlobalLine /></button>
+                    <p className="mr-5">English(US)</p>
+                    <p className="mr-5">$ USD</p>
+                    <p className="mr-5 mt-1"><FaFacebook /></p>
+                    <p className="mr-5 mt-1"><FaXTwitter /></p>
+                    <p className="mr-5 mt-1"><FaInstagram />
+</p>
+                </div>
+            </div>
         </div>
     );
 };

@@ -11,7 +11,6 @@ function App() {
       <Navbar></Navbar>
       <Category></Category>
       <Getaways></Getaways>
-      <Footer></Footer>
     </>
   )
 }
