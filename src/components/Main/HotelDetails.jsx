@@ -5,7 +5,7 @@ const HotelDetails = ({ hotel = {} }) => {
         <div>
             <div className="bg-base-100 w-55 shadow-sm">
                 <figure className="mb-2">
-                    <img className="md:h-[25vh] md:w-[30vh] rounded-xl"
+                    <img className="md:h-[25vh] md:w-[26vh] rounded-xl"
                         src={hotel.image_url}
                         alt="hotel" />
                 </figure>

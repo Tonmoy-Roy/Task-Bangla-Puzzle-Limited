@@ -84,7 +84,7 @@ const Getaways = () => {
                     <p className="md:flex">Terms <span className="mt-[1vh]"><PiDot /></span></p>
                     <p className="md:flex">Sitemap <span className="mt-[1vh]"><PiDot /></span></p>
                     <p className="md:flex">Privacy <span className="mt-[1vh]"><PiDot /></span></p>
-                    <p className="md:flex">Your Privacy Choices <span className="mt-[1vh]"><PiDot /></span></p>
+                    <p className="md:flex mr-2">Your Privacy Choices</p>
                     <img className="md:h-[4vh] ms:w-[4vw]" src={icon} alt="" />
                 </div>
                 <div className="md:flex font-semibold">
@@ -93,8 +93,7 @@ const Getaways = () => {
                     <p className="mr-5">$ USD</p>
                     <p className="mr-5 mt-1"><FaFacebook /></p>
                     <p className="mr-5 mt-1"><FaXTwitter /></p>
-                    <p className="mr-5 mt-1"><FaInstagram />
-</p>
+                    <p className="mr-5 mt-1"><FaInstagram /></p>
                 </div>
             </div>
         </div>
