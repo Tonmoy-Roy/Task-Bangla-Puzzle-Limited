@@ -15,8 +15,8 @@ const Navbar = () => {
     ];
 
     return (
-        <div className="bg-gray-50 mb-8">
-            <div className="navbar bg-gray-50">
+        <div className="bg-gray-50 mb-8 px-8">
+            <div className="navbar bg-gray-50 mt-6">
                 <div className="navbar-start">
                     <div className="dropdown">
                         <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

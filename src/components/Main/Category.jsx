@@ -23,7 +23,7 @@ const Category = () => {
   ];
 
   return (
-    <div className="mb-20">
+    <div className="mb-20 px-8">
       {places.map((placeObj, index) => {
         const filtered = hotel.filter(h => h.place === placeObj.name);
         return (

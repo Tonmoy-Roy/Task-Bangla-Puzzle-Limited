@@ -1,9 +1,9 @@
 
 const Footer = () => {
     return (
-        <div className="md:flex bg-gray-50">
+        <div className="md:flex bg-gray-50 ml-[1vw]">
             <div className="mr-[20vw] text-start">
-                <p className="font-semibold mb-2">Support</p>
+                <p className="font-semibold mb-2 text-sm">Support</p>
                 <p className="mb-2 hover:underline cursor-pointer">Help Center</p>
                 <p className="mb-2 hover:underline cursor-pointer">Get help with a safety issue</p>
                 <p className="mb-2 hover:underline cursor-pointer">AirCover</p>
@@ -13,7 +13,7 @@ const Footer = () => {
                 <p className="mb-2 hover:underline cursor-pointer">Report neighborhood concern</p>
             </div>
             <div className="mr-[20vw] text-start">
-                <p className="font-semibold">Hosting</p>
+                <p className="font-semibold mb-2 text-sm">Hosting</p>
                 <p className="mb-2 hover:underline cursor-pointer">Airbnb your home</p>
                 <p className="mb-2 hover:underline cursor-pointer">Airbnb your experience</p>
                 <p className="mb-2 hover:underline cursor-pointer">Airbnb your service</p>
@@ -26,7 +26,7 @@ const Footer = () => {
                 <p className="mb-2 hover:underline cursor-pointer">Find a co‑host</p>
             </div>
             <div className="text-start">
-                <p className="font-semibold">Airbnb</p>
+                <p className="font-semibold mb-2 text-sm">Airbnb</p>
                 <p className="mb-2 hover:underline cursor-pointer">2025 Summer Release</p>
                 <p className="mb-2 hover:underline cursor-pointer">Newsroom</p>
                 <p className="mb-2 hover:underline cursor-pointer">Careers</p>
