@@ -1,0 +1,337 @@
+[
+    {
+        "currency": "Brazilian real",
+        "code": "BRL",
+        "symbol": "R$"
+    },
+    {
+        "currency": "US dollar",
+        "code": "USD",
+        "symbol": "$"
+    },
+    {
+        "currency": "Euro",
+        "code": "EUR",
+        "symbol": "€"
+    },
+    {
+        "currency": "Japanese yen",
+        "code": "JPY",
+        "symbol": "¥"
+    },
+    {
+        "currency": "British pound sterling",
+        "code": "GBP",
+        "symbol": "£"
+    },
+    {
+        "currency": "Australian dollar",
+        "code": "AUD",
+        "symbol": "$"
+    },
+    {
+        "currency": "Canadian dollar",
+        "code": "CAD",
+        "symbol": "$"
+    },
+    {
+        "currency": "Swiss franc",
+        "code": "CHF",
+        "symbol": "Fr."
+    },
+    {
+        "currency": "Chinese yuan",
+        "code": "CNY",
+        "symbol": "¥"
+    },
+    {
+        "currency": "Indian rupee",
+        "code": "INR",
+        "symbol": "₹"
+    },
+    {
+        "currency": "Russian ruble",
+        "code": "RUB",
+        "symbol": "₽"
+    },
+    {
+        "currency": "South Korean won",
+        "code": "KRW",
+        "symbol": "₩"
+    },
+    {
+        "currency": "Mexican peso",
+        "code": "MXN",
+        "symbol": "$"
+    },
+    {
+        "currency": "Singapore dollar",
+        "code": "SGD",
+        "symbol": "$"
+    },
+    {
+        "currency": "Hong Kong dollar",
+        "code": "HKD",
+        "symbol": "$"
+    },
+    {
+        "currency": "Norwegian krone",
+        "code": "NOK",
+        "symbol": "kr"
+    },
+    {
+        "currency": "Swedish krona",
+        "code": "SEK",
+        "symbol": "kr"
+    },
+    {
+        "currency": "New Zealand dollar",
+        "code": "NZD",
+        "symbol": "$"
+    },
+    {
+        "currency": "Turkish lira",
+        "code": "TRY",
+        "symbol": "₺"
+    },
+    {
+        "currency": "South African rand",
+        "code": "ZAR",
+        "symbol": "R"
+    },
+    {
+        "currency": "Danish krone",
+        "code": "DKK",
+        "symbol": "kr."
+    },
+    {
+        "currency": "Polish złoty",
+        "code": "PLN",
+        "symbol": "zł"
+    },
+    {
+        "currency": "Thai baht",
+        "code": "THB",
+        "symbol": "฿"
+    },
+    {
+        "currency": "Malaysian ringgit",
+        "code": "MYR",
+        "symbol": "RM"
+    },
+    {
+        "currency": "Indonesian rupiah",
+        "code": "IDR",
+        "symbol": "Rp"
+    },
+    {
+        "currency": "Czech koruna",
+        "code": "CZK",
+        "symbol": "Kč"
+    },
+    {
+        "currency": "Israeli new shekel",
+        "code": "ILS",
+        "symbol": "₪"
+    },
+    {
+        "currency": "Chilean peso",
+        "code": "CLP",
+        "symbol": "$"
+    },
+    {
+        "currency": "Colombian peso",
+        "code": "COP",
+        "symbol": "$"
+    },
+    {
+        "currency": "Philippine peso",
+        "code": "PHP",
+        "symbol": "₱"
+    },
+    {
+        "currency": "United Arab Emirates dirham",
+        "code": "AED",
+        "symbol": "د.إ"
+    },
+    {
+        "currency": "Saudi riyal",
+        "code": "SAR",
+        "symbol": "ر.س"
+    },
+    {
+        "currency": "Taiwan dollar",
+        "code": "TWD",
+        "symbol": "NT$"
+    },
+    {
+        "currency": "Iranian rial",
+        "code": "IRR",
+        "symbol": "﷼"
+    },
+    {
+        "currency": "Vietnamese dong",
+        "code": "VND",
+        "symbol": "₫"
+    },
+    {
+        "currency": "Argentine peso",
+        "code": "ARS",
+        "symbol": "$"
+    },
+    {
+        "currency": "Peruvian sol",
+        "code": "PEN",
+        "symbol": "S/"
+    },
+    {
+        "currency": "Egyptian pound",
+        "code": "EGP",
+        "symbol": "£"
+    },
+    {
+        "currency": "Bangladeshi taka",
+        "code": "BDT",
+        "symbol": "৳"
+    },
+    {
+        "currency": "Pakistani rupee",
+        "code": "PKR",
+        "symbol": "₨"
+    },
+    {
+        "currency": "Sri Lankan rupee",
+        "code": "LKR",
+        "symbol": "₨"
+    },
+    {
+        "currency": "Romanian leu",
+        "code": "RON",
+        "symbol": "lei"
+    },
+    {
+        "currency": "Hungarian forint",
+        "code": "HUF",
+        "symbol": "Ft"
+    },
+    {
+        "currency": "Bulgarian lev",
+        "code": "BGN",
+        "symbol": "лв"
+    },
+    {
+        "currency": "Croatian kuna",
+        "code": "HRK",
+        "symbol": "kn"
+    },
+    {
+        "currency": "Icelandic króna",
+        "code": "ISK",
+        "symbol": "kr"
+    },
+    {
+        "currency": "Serbian dinar",
+        "code": "RSD",
+        "symbol": "дин."
+    },
+    {
+        "currency": "Ukrainian hryvnia",
+        "code": "UAH",
+        "symbol": "₴"
+    },
+    {
+        "currency": "Kazakhstani tenge",
+        "code": "KZT",
+        "symbol": "₸"
+    },
+    {
+        "currency": "Uzbekistani som",
+        "code": "UZS",
+        "symbol": "сўм"
+    },
+    {
+        "currency": "Algerian dinar",
+        "code": "DZD",
+        "symbol": "د.ج"
+    },
+    {
+        "currency": "Moroccan dirham",
+        "code": "MAD",
+        "symbol": "د.م."
+    },
+    {
+        "currency": "Tunisian dinar",
+        "code": "TND",
+        "symbol": "د.ت"
+    },
+    {
+        "currency": "Ghanaian cedi",
+        "code": "GHS",
+        "symbol": "₵"
+    },
+    {
+        "currency": "Nigerian naira",
+        "code": "NGN",
+        "symbol": "₦"
+    },
+    {
+        "currency": "Kenyan shilling",
+        "code": "KES",
+        "symbol": "KSh"
+    },
+    {
+        "currency": "Ugandan shilling",
+        "code": "UGX",
+        "symbol": "USh"
+    },
+    {
+        "currency": "Tanzanian shilling",
+        "code": "TZS",
+        "symbol": "TSh"
+    },
+    {
+        "currency": "Ethiopian birr",
+        "code": "ETB",
+        "symbol": "Br"
+    },
+    {
+        "currency": "Angolan kwanza",
+        "code": "AOA",
+        "symbol": "Kz"
+    },
+    {
+        "currency": "Mozambican metical",
+        "code": "MZN",
+        "symbol": "MT"
+    },
+    {
+        "currency": "Zambian kwacha",
+        "code": "ZMW",
+        "symbol": "ZK"
+    },
+    {
+        "currency": "Zimbabwean dollar",
+        "code": "ZWL",
+        "symbol": "$"
+    },
+    {
+        "currency": "Botswanan pula",
+        "code": "BWP",
+        "symbol": "P"
+    },
+    {
+        "currency": "Namibian dollar",
+        "code": "NAD",
+        "symbol": "$"
+    },
+    {
+        "currency": "Lesotho loti",
+        "code": "LSL",
+        "symbol": "M"
+    },
+    {
+        "currency": "Swazi lilangeni",
+        "code": "SZL",
+        "symbol": "L"
+    }
+]

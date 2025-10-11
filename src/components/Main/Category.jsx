@@ -5,7 +5,7 @@ const Category = () => {
   const [hotel, setHotel] = useState([]);
 
   useEffect(() => {
-    fetch('/public/airbnb.json')
+    fetch('airbnb.json')
       .then(res => res.json())
       .then(data => setHotel(data));
   }, []);

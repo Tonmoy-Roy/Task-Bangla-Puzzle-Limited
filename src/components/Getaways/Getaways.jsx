@@ -6,6 +6,7 @@ import { RiGlobalLine } from "react-icons/ri";
 import { FaFacebook } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaInstagram } from "react-icons/fa";
+import { IoIosArrowDown, IoIosArrowUp } from "react-icons/io";
 
 
 const Getaways = () => {
@@ -18,10 +19,13 @@ const Getaways = () => {
             .then(data => setCity(data))
     }, [])
 
+    const [isExpanded, setIsExpanded] = useState(false);
+    const initialItemCount = 17;
+
     return (
         <div className="bg-gray-50 p-8">
             <p className="font-semibold text-2xl text-start ml-[3.5vw] mb-3">Inspiration for future getaways</p>
-            <div className="tabs tabs-border flex mb-20 ml-[2.5vw]">
+            <div className="tabs tabs-border md:flex mb-20 ml-[2.5vw]">
                 <input
                     type="radio" className="tab font-semibold mb-3" aria-label="Travel tips & inspiration"
                     checked={activeTab === 'salad'} onChange={() => setActiveTab('salad')}
@@ -64,15 +68,24 @@ const Getaways = () => {
                     checked={activeTab === 'pizza'} onChange={() => setActiveTab('pizza')}
                 />
                 <div role="tabpanel" className="tab-content bg-base-100 text-start ml-[1vw]">
-                    <div className="grid grid-cols-6 gap-5 bg-gray-50">
+                    <div className="grid grid-cols-6 gap-5 bg-gray-50 p-4 rounded-lg">
                         {
-                            city.map(city => (
-                                <div>
-                                    <p className="font-semibold">{city.city}</p>
-                                    <p className="text-gray-600">{city.state}</p>
+                            (isExpanded ? city : city.slice(0, initialItemCount)).map((cityItem, index) => (
+                                <div key={index}>
+                                    <p className="font-semibold">{cityItem.city}</p>
+                                    <p className="text-gray-600">{cityItem.state}</p>
                                 </div>
                             ))
                         }
+                        {city.length > initialItemCount && (
+                            <button
+                                onClick={() => setIsExpanded(!isExpanded)}
+                                className="font-semibold text-black hover:underline flex items-start pt-1 gap-1"
+                            >
+                                {isExpanded ? 'Show less' : 'Show more'}
+                                {isExpanded ? <IoIosArrowUp /> : <IoIosArrowDown />}
+                            </button>
+                        )}
                     </div>
                 </div>
             </div>
@@ -80,7 +93,7 @@ const Getaways = () => {
             <div className="divider md:w-[92.5vw] ml-[1vw]"></div>
             <div className="md:flex justify-between ml-[1vw]">
                 <div className="md:flex">
-                    <p className=" md:flex"><span>© 2025 Airbnb, Inc.</span> <span className="mt-[1vh]"><PiDot /></span></p>
+                    <p className="md:flex"><span>© 2025 Airbnb, Inc.</span> <span className="mt-[1vh]"><PiDot /></span></p>
                     <p className="md:flex">Terms <span className="mt-[1vh]"><PiDot /></span></p>
                     <p className="md:flex">Sitemap <span className="mt-[1vh]"><PiDot /></span></p>
                     <p className="md:flex">Privacy <span className="mt-[1vh]"><PiDot /></span></p>

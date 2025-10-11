@@ -10,7 +10,7 @@ const HotelDetails = ({ hotel = {} }) => {
         <div>
             <div className="bg-base-100 w-55 shadow-sm">
                 <figure className="mb-2 relative">
-                    <img className="md:h-[25vh] md:w-[26vh] rounded-xl"
+                    <img className="md:h-[25vh] md:w-[27.5vh] rounded-xl"
                         src={hotel.image_url}
                         alt="hotel" />
                     <div className="absolute top-2 left-3 bg-gray-200 rounded-2xl text-sm font-semibold p-1 cursor-pointer">Guest favorite</div>
@@ -26,7 +26,6 @@ const HotelDetails = ({ hotel = {} }) => {
 
                                     <h3 className="text-2xl font-semibold mb-4 text-start">Welcome to Airbnb</h3>
 
-                                    {/* Country and phone input */}
                                     <div className="border rounded-lg mb-4">
                                         <select className="w-full border-b px-3 py-2 text-gray-600">
                                             <option>Bangladesh (+880)</option>
@@ -118,7 +117,7 @@ const HotelDetails = ({ hotel = {} }) => {
                                     </div>
 
                                     <p className="text-sm text-gray-500 mb-3 text-start">
-                                        We’ll call or text you to confirm your number. Standard messageand data rates apply. <span className="underline">Privacy Policy</span>
+                                        We’ll call or text you to confirm your number. Standard message and data rates apply. <span className="underline">Privacy Policy</span>
                                     </p>
 
                                     <button className="w-full bg-gradient-to-r from-rose-500 to-pink-500 text-white py-3 rounded-lg font-semibold mb-5">
@@ -131,7 +130,6 @@ const HotelDetails = ({ hotel = {} }) => {
                                         <hr className="flex-grow border-gray-300" />
                                     </div>
 
-                                    {/* Other login methods */}
                                     <div className="space-y-3">
                                         <button className="w-full border rounded-lg py-3 flex items-center justify-center gap-2 hover:bg-gray-100">
                                             <FcGoogle className="text-xl" />

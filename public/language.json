@@ -1,0 +1,302 @@
+[
+    {
+        "language": "English",
+        "country": "United States"
+    },
+    {
+        "language": "Dansk",
+        "country": "Danmark"
+    },
+    {
+        "language": "Español",
+        "country": "España"
+    },
+    {
+        "language": "Français",
+        "country": "France"
+    },
+    {
+        "language": "Deutsch",
+        "country": "Deutschland"
+    },
+    {
+        "language": "Italiano",
+        "country": "Italia"
+    },
+    {
+        "language": "Português",
+        "country": "Portugal"
+    },
+    {
+        "language": "Nederlands",
+        "country": "Nederland"
+    },
+    {
+        "language": "Svenska",
+        "country": "Sverige"
+    },
+    {
+        "language": "Norsk",
+        "country": "Norge"
+    },
+    {
+        "language": "Suomi",
+        "country": "Suomi"
+    },
+    {
+        "language": "Polski",
+        "country": "Polska"
+    },
+    {
+        "language": "Türkçe",
+        "country": "Türkiye"
+    },
+    {
+        "language": "Русский",
+        "country": "Россия"
+    },
+    {
+        "language": "日本語",
+        "country": "日本"
+    },
+    {
+        "language": "中文",
+        "country": "中国"
+    },
+    {
+        "language": "한국어",
+        "country": "대한민국"
+    },
+    {
+        "language": "العربية",
+        "country": "المملكة العربية السعودية"
+    },
+    {
+        "language": "हिन्दी",
+        "country": "भारत"
+    },
+    {
+        "language": "বাংলা",
+        "country": "বাংলাদেশ"
+    },
+    {
+        "language": "اردو",
+        "country": "پاکستان"
+    },
+    {
+        "language": "فارسی",
+        "country": "ایران"
+    },
+    {
+        "language": "עברית",
+        "country": "ישראל"
+    },
+    {
+        "language": "Ελληνικά",
+        "country": "Ελλάδα"
+    },
+    {
+        "language": "Magyar",
+        "country": "Magyarország"
+    },
+    {
+        "language": "Čeština",
+        "country": "Česko"
+    },
+    {
+        "language": "Slovenčina",
+        "country": "Slovensko"
+    },
+    {
+        "language": "Română",
+        "country": "România"
+    },
+    {
+        "language": "Български",
+        "country": "България"
+    },
+    {
+        "language": "Srpski",
+        "country": "Srbija"
+    },
+    {
+        "language": "Hrvatski",
+        "country": "Hrvatska"
+    },
+    {
+        "language": "Українська",
+        "country": "Україна"
+    },
+    {
+        "language": "Tiếng Việt",
+        "country": "Việt Nam"
+    },
+    {
+        "language": "ไทย",
+        "country": "ประเทศไทย"
+    },
+    {
+        "language": "Bahasa Indonesia",
+        "country": "Indonesia"
+    },
+    {
+        "language": "Bahasa Melayu",
+        "country": "Malaysia"
+    },
+    {
+        "language": "Tagalog",
+        "country": "Pilipinas"
+    },
+    {
+        "language": "Afrikaans",
+        "country": "South Africa"
+    },
+    {
+        "language": "isiZulu",
+        "country": "South Africa"
+    },
+    {
+        "language": "Kiswahili",
+        "country": "Kenya"
+    },
+    {
+        "language": "Yorùbá",
+        "country": "Nigeria"
+    },
+    {
+        "language": "Igbo",
+        "country": "Nigeria"
+    },
+    {
+        "language": "Hausa",
+        "country": "Nigeria"
+    },
+    {
+        "language": "Amharic",
+        "country": "Ethiopia"
+    },
+    {
+        "language": "Oromo",
+        "country": "Ethiopia"
+    },
+    {
+        "language": "Somali",
+        "country": "Somalia"
+    },
+    {
+        "language": "Tigrinya",
+        "country": "Eritrea"
+    },
+    {
+        "language": "Berber",
+        "country": "Morocco"
+    },
+    {
+        "language": "Shona",
+        "country": "Zimbabwe"
+    },
+    {
+        "language": "Xhosa",
+        "country": "South Africa"
+    },
+    {
+        "language": "Tswana",
+        "country": "Botswana"
+    },
+    {
+        "language": "Sesotho",
+        "country": "Lesotho"
+    },
+    {
+        "language": "Twi",
+        "country": "Ghana"
+    },
+    {
+        "language": "Ewe",
+        "country": "Ghana"
+    },
+    {
+        "language": "Fula",
+        "country": "Senegal"
+    },
+    {
+        "language": "Wolof",
+        "country": "Senegal"
+    },
+    {
+        "language": "Malagasy",
+        "country": "Madagascar"
+    },
+    {
+        "language": "Kinyarwanda",
+        "country": "Rwanda"
+    },
+    {
+        "language": "Kirundi",
+        "country": "Burundi"
+    },
+    {
+        "language": "Luganda",
+        "country": "Uganda"
+    },
+    {
+        "language": "Tamil",
+        "country": "Sri Lanka"
+    },
+    {
+        "language": "Sinhala",
+        "country": "Sri Lanka"
+    },
+    {
+        "language": "Telugu",
+        "country": "India"
+    },
+    {
+        "language": "Kannada",
+        "country": "India"
+    },
+    {
+        "language": "Malayalam",
+        "country": "India"
+    },
+    {
+        "language": "Marathi",
+        "country": "India"
+    },
+    {
+        "language": "Gujarati",
+        "country": "India"
+    },
+    {
+        "language": "Punjabi",
+        "country": "India"
+    },
+    {
+        "language": "Odia",
+        "country": "India"
+    },
+    {
+        "language": "Assamese",
+        "country": "India"
+    },
+    {
+        "language": "Maithili",
+        "country": "India"
+    },
+    {
+        "language": "Santhali",
+        "country": "India"
+    },
+    {
+        "language": "Kashmiri",
+        "country": "India"
+    },
+    {
+        "language": "Nepali",
+        "country": "Nepal"
+    },
+    {
+        "language": "Dzongkha",
+        "country": "Bhutan"
+    }
+]

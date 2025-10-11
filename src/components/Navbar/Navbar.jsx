@@ -1,19 +1,28 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { RiGlobalLine } from "react-icons/ri";
 import { RxHamburgerMenu } from "react-icons/rx";
 import { SiAirbnb } from "react-icons/si";
+import { BsTranslate } from "react-icons/bs";
+import { GoQuestion } from "react-icons/go";
+
 import home from '../../assets/home.png'
 import ballon from '../../assets/baloon.png'
 import service from '../../assets/service.png'
+import woman from "../../assets/business_13565789.png"
 
 const Navbar = () => {
     const [active, setActive] = useState("Homes");
+    const [activeTab, setActiveTab] = useState('salad');
+    const [languages, setLanguages] = useState([]);
+    const [currency, setCurrency] = useState([]);
+
     const menuItems = [
         { label: "Homes", icon: <img className="md:h-[6vh] md:w-[3vw]" src={home} /> },
         { label: "Experiences", icon: <img className="md:h-[6vh] md:w-[3vw]" src={ballon} /> },
         { label: "Services", icon: <img className="md:h-[6vh] md:w-[3vw]" src={service} /> },
     ];
     const [selectedCard, setSelectedCard] = useState(null);
+    const [isOpen, setIsOpen] = useState(false);
 
     // An array to hold card data, making the code cleaner and easier to manage.
     const cardOptions = [
@@ -21,6 +30,18 @@ const Navbar = () => {
         { id: 'ballon', src: ballon, alt: 'A hot air balloon' },
         { id: 'service', src: service, alt: 'Room service' }
     ];
+
+    useEffect(() => {
+        fetch('language.json')
+            .then(res => res.json())
+            .then(data => setLanguages(data))
+    }, [])
+
+    useEffect(() => {
+        fetch('currency.json')
+            .then(res => res.json())
+            .then(data => setCurrency(data))
+    }, [])
 
     return (
         <div className="bg-gray-50 mb-8 px-8">
@@ -64,9 +85,10 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <button className="font-semibold mr-3" onClick={() => document.getElementById('my_modal_1').showModal()}>Become a host</button>
+                    {/* <button className="text-xl mr-5"><RiGlobalLine /></button> */}
+                    <button className="font-semibold mr-5 hover:bg-gray-200 rounded-full p-2" onClick={() => document.getElementById('my_modal_1').showModal()}>Become a host</button>
                     <dialog id="my_modal_1" className="modal">
-                        <div className="modal-box  md:h-[90vh] md:w-[65vw] rounded-3xl md:max-w-none">
+                        <div className="modal-box md:h-[90vh] md:w-[65vw] rounded-3xl md:max-w-none">
                             <form method="dialog">
                                 <button className="btn btn-sm btn-circle btn-ghost absolute left-2 top-2">✕</button>
                             </form>
@@ -98,8 +120,105 @@ const Navbar = () => {
                             </div>
                         </div>
                     </dialog>
-                    <button className="text-xl mr-5"><RiGlobalLine /></button>
-                    <button className="text-xl"><RxHamburgerMenu /></button>
+                    {/* globe */}
+                    <button className="font-semibold mr-5 bg-gray-200 rounded-full p-2" onClick={() => document.getElementById('my_modal_5').showModal()}><RiGlobalLine className="text-xl " /></button>
+                    <dialog id="my_modal_5" className="modal">
+                        <div className="modal-box  md:h-[90vh] md:w-[65vw] rounded-3xl md:max-w-none">
+                            <div className="mb-10">
+                                <form method="dialog">
+                                    <button className="btn btn-sm btn-circle btn-ghost absolute left-2 top-2">✕</button>
+                                </form>
+                            </div>
+                            <div className="tabs tabs-border md:flex mb-20">
+                                <input
+                                    type="radio" className="tab font-semibold mb-10" aria-label="
+                                    Language and region"
+                                    checked={activeTab === 'salad'} onChange={() => setActiveTab('salad')}
+                                />
+                                <div role="tabpanel" className="tab-content bg-base-100 text-start ml-[1vw]">
+                                    <div className="md:flex bg-gray-100 p-2 md:w-[33vw] rounded-2xl mb-10">
+                                        <div className="mr-2 md:w-[28vw]">
+                                            <div className="md:flex">
+                                                <p className="mr-2">Translation</p>
+                                                <BsTranslate />
+                                            </div>
+                                            <p>Automatically translate descriptions and reviews to English.</p>
+                                        </div>
+                                        <div className="mt-2">
+                                            <input type="checkbox" defaultChecked className="toggle" />
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <p className="font-semibold text-2xl mb-5">Choose a language and region</p>
+                                        <div className="md:grid grid-cols-5">
+                                            {
+                                                languages.map(language => (
+                                                    <div div className="mb-5">
+                                                        <p className=''>{language.language}</p>
+                                                        <p className='text-gray-500'>{language.country}</p>
+                                                    </div>
+                                                ))
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <input
+                                    type="radio" className="tab font-semibold" aria-label="Currency"
+                                    checked={activeTab === 'pizza'} onChange={() => setActiveTab('pizza')}
+                                />
+                                <div role="tabpanel" className="tab-content bg-base-100 text-start ml-[1vw]">
+                                    <div>
+                                        <p className="font-semibold text-2xl mb-5">Choose a currency</p>
+                                        <div className="md:grid grid-cols-5">
+                                            {
+                                                currency.map(currency => (
+                                                    <div className="mb-5">
+                                                        <p className=''>{currency.currency}</p>
+                                                        <p className='text-gray-500'>{currency.code} - {currency.symbol}</p>
+                                                    </div>
+                                                ))
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </dialog>
+                    {/* hamburger */}
+                    <div className="relative">
+                        <button className="bg-gray-200 rounded-full p-2" onClick={() => setIsOpen(!isOpen)}>
+                            <RxHamburgerMenu size={17} className="mt-1" />
+                        </button>
+
+                        {isOpen && (
+                            <div className="absolute right-0 top-full mt-2 md:w-[18vw] bg-base-100 shadow-lg rounded-box z-10">
+                                <div className="md:flex items-center gap-2 cursor-pointer hover:bg-gray-100 p-2 rounded mt-2 mb-2">
+                                    <div className="text-xl ml-3">
+                                        <GoQuestion />
+                                    </div>
+                                    <div>
+                                        <p className="">Help Center</p>
+                                    </div>
+                                </div>
+                                <p className="border-t border-gray-300 w-[calc(100%-1rem)] mx-2 mb-2"></p>
+                                <div className="md:flex cursor-pointer hover:bg-gray-100 p-2 rounded mb-2">
+                                    <div>
+                                        <p className="font-semibold text-start ml-3">Become a host</p>
+                                        <p className="text-start ml-3 text-sm text-gray-600">It's easy to start hosting and earn extra income</p>
+                                    </div>
+                                    <div><img className="md:h-[8vh] md:w-[6vw]" src={woman} alt="" /></div>
+                                </div>
+                                <p className="border-t border-gray-300 w-[calc(100%-1rem)] mx-2 text-start mb-2"></p>
+                                <div className="cursor-pointer hover:bg-gray-100 p-2 rounded"><p className="text-start  ml-3">Find a co-host</p></div>
+                                <div className=" cursor-pointer hover:bg-gray-100 p-2 rounded mb-2"><p className="text-start ml-3">Gift cards</p></div>
+                                <p className=" text-start border-t border-gray-300 w-[calc(100%-1rem)] mx-2 mb-2"></p>
+                                <div className="cursor-pointer hover:bg-gray-100 p-2 rounded mb-2"><p className="text-start ml-3 mb-2">Login in or sign up</p></div>
+
+
+                            </div>
+                        )}
+                    </div>
                 </div>
             </div>
             <div className="shadow-sm">
