@@ -188,9 +188,8 @@ const Navbar = () => {
 
     return (
         <div className="mb-8">
-            <form className="md:hidden mt-2 fixed z-50">
-                <div className="flex items-center justify-center bg-white border border-gray-300 rounded-full px-5 py-3 
-                   hover:shadow-md transition-all duration-200 cursor-pointer">
+            <form className="md:hidden fixed top-0 z-50 w-full bg-white px-4">
+                <div className="flex items-center justify-center border border-gray-300 rounded-full px-5 py-3 hover:shadow-md transition-all duration-200 cursor-pointer">
                     <FaSearch className="text-gray-600 mr-2 text-sm" />
                     <input
                         type="text"
@@ -199,7 +198,7 @@ const Navbar = () => {
                     />
                 </div>
             </form>
-            <div className="navbar fixed top-0 z-50 mt-0 w-[100%] bg-gray-50 px-10 left-0">
+            <div className="navbar fixed md:top-0 top-[40px] z-40 w-full bg-gray-50 px-10 left-0">
                 <div className="navbar-start">
                     <button className="text-2xl mr-1 text-red-600 hidden md:block"><SiAirbnb /></button>
                     <button className="text-xl text-red-600 font-bold hidden md:block">airbnb</button>
