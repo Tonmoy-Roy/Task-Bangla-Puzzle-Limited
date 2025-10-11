@@ -21,24 +21,24 @@ const HotelSlider = ({ title, hotels }) => {
   return (
     <div className="mb-8">
       <div className="md:flex justify-between mb-3">
-        <p className="text-start ml-[3vw] font-bold text-lg md:flex items-center gap-1">
-          <span>{title}</span>
-          <IoIosArrowForward />
+        <p className="text-start ml-[3vw] font-bold text-lg flex items-center">
+          <span className="">{title}</span>
+          <IoIosArrowForward/>
         </p>
-        <div className="flex gap-2 mr-[3vw]">
+        <div className="hidden md:flex gap-2 mr-[3vw]">
           <button
             onClick={handlePrev}
             disabled={!canScrollLeft}
             className="p-2 rounded-full bg-gray-200 hover:bg-gray-300 disabled:opacity-50"
           >
-            <IoIosArrowBack />
+            <IoIosArrowBack/>
           </button>
           <button
             onClick={handleNext}
             disabled={!canScrollRight}
             className="p-2 rounded-full bg-gray-200 hover:bg-gray-300 disabled:opacity-50"
           >
-            <IoIosArrowForward />
+            <IoIosArrowForward/>
           </button>
         </div>
       </div>

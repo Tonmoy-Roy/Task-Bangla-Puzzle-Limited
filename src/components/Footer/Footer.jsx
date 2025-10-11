@@ -12,6 +12,7 @@ const Footer = () => {
                 <p className="mb-2 hover:underline cursor-pointer">Cancellation options</p>
                 <p className="mb-2 hover:underline cursor-pointer">Report neighborhood concern</p>
             </div>
+            <p className="border-t border-gray-300 w-[calc(100%-1rem)] mx-2 mb-5 mt-5 md:hidden"></p>
             <div className="mr-[20vw] text-start">
                 <p className="font-semibold mb-2 text-sm">Hosting</p>
                 <p className="mb-2 hover:underline cursor-pointer">Airbnb your home</p>
@@ -25,6 +26,8 @@ const Footer = () => {
                 <p className="mb-2 hover:underline cursor-pointer">Join a free Hosting class</p>
                 <p className="mb-2 hover:underline cursor-pointer">Find a co‑host</p>
             </div>
+            <p className="border-t border-gray-300 w-[calc(100%-1rem)] mx-2 mb-5 mt-5 md:hidden"></p>
+
             <div className="text-start">
                 <p className="font-semibold mb-2 text-sm">Airbnb</p>
                 <p className="mb-2 hover:underline cursor-pointer">2025 Summer Release</p>

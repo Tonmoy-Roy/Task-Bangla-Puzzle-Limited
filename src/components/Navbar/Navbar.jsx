@@ -8,7 +8,7 @@ import { FaCity, FaLandmark, FaTree } from 'react-icons/fa';
 import { FaBridge } from "react-icons/fa6";
 import { FaMountain, FaChurch, FaMosque, FaWater, FaMonument, FaFortAwesome, FaArchway, FaGlobe, FaMap, FaShip, FaTrain, FaPlane, FaBuilding, FaStar, FaHeart } from 'react-icons/fa';
 import { GiPagoda } from "react-icons/gi";
-import { FiMinus, FiPlus } from 'react-icons/fi';
+import { FaSearch } from "react-icons/fa";
 
 import home from '../../assets/home.png'
 import ballon from '../../assets/baloon.png'
@@ -22,9 +22,9 @@ const Navbar = () => {
     const [currency, setCurrency] = useState([]);
 
     const menuItems = [
-        { label: "Homes", icon: <img className="md:h-[6vh] md:w-[3vw]" src={home} /> },
-        { label: "Experiences", icon: <img className="md:h-[6vh] md:w-[3vw]" src={ballon} /> },
-        { label: "Services", icon: <img className="md:h-[6vh] md:w-[3vw]" src={service} /> },
+        { label: "Homes", icon: <img className="h-[6vh] w-[12vw] md:w-[3vw] " src={home} /> },
+        { label: "Experiences", icon: <img className="h-[6vh] w-[12vw] md:w-[3vw] " src={ballon} /> },
+        { label: "Services", icon: <img className="h-[6vh] w-[12vw] md:w-[3vw]" src={service} /> },
     ];
 
     const suggestedDestinations = [
@@ -166,49 +166,57 @@ const Navbar = () => {
             .then(data => setCurrency(data))
     }, [])
 
+    // const [showBar, setShowBar] = useState(true);
+    // const [lastScrollY, setLastScrollY] = useState(0);
+
+    // useEffect(() => {
+    //     const handleScroll = () => {
+    //         const currentScrollY = window.scrollY;
+    //         if (currentScrollY > lastScrollY && currentScrollY > 100) {
+    //             // Scrolling down → hide
+    //             setShowBar(false);
+    //         } else {
+    //             // Scrolling up → show
+    //             setShowBar(true);
+    //         }
+    //         setLastScrollY(currentScrollY);
+    //     };
+
+    //     window.addEventListener("scroll", handleScroll);
+    //     return () => window.removeEventListener("scroll", handleScroll);
+    // }, [lastScrollY]);
+
     return (
-        <div className="bg-gray-50 mb-8 px-8">
-            <div className="navbar bg-gray-50 mt-2">
-                <div className="navbar-start">
-                    <div className="dropdown">
-                        <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
-                            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
-                        </div>
-                        <ul
-                            tabIndex={0}
-                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                            <li><a>Homes</a></li>
-                            <li><a>Experinces</a></li>
-                            <li><a>Services</a></li>
-                        </ul>
-                    </div>
-                    <button className="text-2xl mr-1 text-red-600 "><SiAirbnb /></button>
-                    <button className="text-xl text-red-600 font-bold">airbnb</button>
+        <div className="mb-8">
+            <form className="md:hidden mt-2 fixed z-50">
+                <div className="flex items-center justify-center bg-white border border-gray-300 rounded-full px-5 py-3 
+                   hover:shadow-md transition-all duration-200 cursor-pointer">
+                    <FaSearch className="text-gray-600 mr-2 text-sm" />
+                    <input
+                        type="text"
+                        placeholder="Start your search"
+                        className="flex-grow border-none focus:outline-none text-gray-700 font-medium text-sm p-0"
+                    />
                 </div>
-                <div className="navbar-center hidden lg:flex">
+            </form>
+            <div className="navbar fixed top-0 z-50 mt-0 w-[100%] bg-gray-50 px-10 left-0">
+                <div className="navbar-start">
+                    <button className="text-2xl mr-1 text-red-600 hidden md:block"><SiAirbnb /></button>
+                    <button className="text-xl text-red-600 font-bold hidden md:block">airbnb</button>
+                </div>
+                <div className="navbar-center">
                     <ul className="menu menu-horizontal px-1">
                         {menuItems.map((item) => (
                             <li key={item.label}>
-                                <a
-                                    onClick={() => setActive(item.label)}
-                                    className={`flex items-center gap-2 pb-1 ${active === item.label
-                                        ? "border-b-[2px] border-black font-bold"
-                                        : "border-b-[2px] border-transparent"
-                                        }`}
-                                >
+                                <a onClick={() => setActive(item.label)} className={`flex flex-col items-center pb-1 gap-1 md:flex-row md:items-center md:gap-2 mr-5 ${active === item.label ? "border-b-[2px] border-black font-bold" : "border-b-[2px] border-transparent"}`}>
                                     {item.icon}
                                     <span>{item.label}</span>
-                                    {/* Show badge if exists
-                                    {item.badge && (
-                                        <div className="badge badge-secondary text-xs">{item.badge}</div>
-                                    )} */}
                                 </a>
                             </li>
                         ))}
                     </ul>
                 </div>
-                <div className="navbar-end">
-                    {/* <button className="text-xl mr-5"><RiGlobalLine /></button> */}
+                <div className="navbar-end hidden md:flex">
                     <button className="font-semibold mr-5 hover:bg-gray-200 rounded-full p-2" onClick={() => document.getElementById('my_modal_1').showModal()}>Become a host</button>
                     <dialog id="my_modal_1" className="modal">
                         <div className="modal-box md:h-[90vh] md:w-[65vw] rounded-3xl md:max-w-none">
@@ -336,7 +344,7 @@ const Navbar = () => {
                                 <div className="cursor-pointer hover:bg-gray-100 p-2 rounded"><p className="text-start  ml-3">Find a co-host</p></div>
                                 <div className=" cursor-pointer hover:bg-gray-100 p-2 rounded mb-2"><p className="text-start ml-3">Gift cards</p></div>
                                 <p className=" text-start border-t border-gray-300 w-[calc(100%-1rem)] mx-2 mb-2"></p>
-                                <div className="cursor-pointer hover:bg-gray-100 p-2 rounded mb-2"><p className="text-start ml-3 mb-2">Login in or sign up</p></div>
+                                <div className="cursor-pointer hover:bg-gray-100 p-2 rounded mb-2"><p className="text-start ml-3 mb-2">Log in or sign up</p></div>
 
 
                             </div>
@@ -345,14 +353,11 @@ const Navbar = () => {
                 </div>
             </div>
 
-            <div className="shadow-sm">
+            <div className="mt-[15vh]">
                 <div className="navbar-end mb-8">
-                    {/* 1. Wrap the search bar in a new relative container */}
                     <div className="relative" ref={searchContainerRef}>
-                        {/* This is your original search bar container */}
                         <div className="hidden md:flex bg-white border rounded-full items-center overflow-hidden">
                             {/* Where */}
-                            {/* NOTE: We removed the modal from here */}
                             <div className="px-4 py-2 border-r">
                                 <label className="block text-xs font-semibold text-start">Where</label>
                                 <input
@@ -430,6 +435,7 @@ const Navbar = () => {
                     </div>
                 </div>
             </div>
+
         </div>
     );
 };

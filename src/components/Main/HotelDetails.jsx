@@ -8,7 +8,7 @@ import { FaFacebook } from "react-icons/fa";
 const HotelDetails = ({ hotel = {} }) => {
     return (
         <div>
-            <div className="bg-base-100 w-55 shadow-sm">
+            <div className="bg-base-100 w-55 mb-3">
                 <figure className="mb-2 relative">
                     <img className="md:h-[25vh] md:w-[27.5vh] rounded-xl"
                         src={hotel.image_url}
@@ -17,7 +17,7 @@ const HotelDetails = ({ hotel = {} }) => {
                     <p className="absolute top-2 right-6 text-2xl">
                         <button className="" onClick={() => document.getElementById('my_modal_3').showModal()}><AiTwotoneHeart /></button>
                         <dialog id="my_modal_3" className="modal">
-                            <div className="modal-box md:h-[90vh] md:w-[38vw] md:max-w-none rounded-4xl">
+                            <div className="modal-box h-[90vh] md:h-[90vh] md:w-[38vw] md:max-w-none rounded-4xl">
                                 <form method="dialog">
                                     <button className="btn btn-sm btn-circle btn-ghost absolute left-2 top-2 ">✕</button>
                                     <h2 className="text-center text-lg font-semibold mb-5">
