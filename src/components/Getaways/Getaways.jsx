@@ -11,6 +11,7 @@ import { IoIosArrowDown, IoIosArrowUp } from "react-icons/io";
 const Getaways = () => {
     const [activeTab, setActiveTab] = useState('salad');
     const [city, setCity] = useState([]);
+    const [isExpanded, setIsExpanded] = useState(false);
 
     useEffect(() => {
         fetch('getwaysdata.json')
@@ -18,7 +19,6 @@ const Getaways = () => {
             .then(data => setCity(data))
     }, [])
 
-    const [isExpanded, setIsExpanded] = useState(false);
     const initialItemCount = 17;
 
     return (

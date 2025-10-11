@@ -20,12 +20,46 @@ const Navbar = () => {
     const [activeTab, setActiveTab] = useState('salad');
     const [languages, setLanguages] = useState([]);
     const [currency, setCurrency] = useState([]);
+    const [isModalOpen, setIsModalOpen] = useState(false);
+    const searchContainerRef = useRef(null);
+    const [selectedCard, setSelectedCard] = useState(null);
+    const [isOpen, setIsOpen] = useState(false);
 
     const menuItems = [
         { label: "Homes", icon: <img className="h-[6vh] w-[12vw] md:w-[3vw] " src={home} /> },
         { label: "Experiences", icon: <img className="h-[6vh] w-[12vw] md:w-[3vw] " src={ballon} /> },
         { label: "Services", icon: <img className="h-[6vh] w-[12vw] md:w-[3vw]" src={service} /> },
     ];
+
+    const cardOptions = [
+        { id: 'home', src: home, alt: 'A comfortable home' },
+        { id: 'ballon', src: ballon, alt: 'A hot air balloon' },
+        { id: 'service', src: service, alt: 'Room service' }
+    ];
+
+    useEffect(() => {
+        function handleClickOutside(event) {
+            if (searchContainerRef.current && !searchContainerRef.current.contains(event.target)) {
+                setIsModalOpen(false);
+            }
+        }
+        document.addEventListener("mousedown", handleClickOutside);
+        return () => {
+            document.removeEventListener("mousedown", handleClickOutside);
+        };
+    }, [searchContainerRef]);
+
+    useEffect(() => {
+        fetch('language.json')
+            .then(res => res.json())
+            .then(data => setLanguages(data))
+    }, [])
+
+    useEffect(() => {
+        fetch('currency.json')
+            .then(res => res.json())
+            .then(data => setCurrency(data))
+    }, [])
 
     const suggestedDestinations = [
         {
@@ -129,73 +163,13 @@ const Navbar = () => {
             subtitle: 'Cradle of the Renaissance with Uffizi Gallery',
         }
     ];
-    const [isModalOpen, setIsModalOpen] = useState(false);
-    const searchContainerRef = useRef(null);
-
-    useEffect(() => {
-        function handleClickOutside(event) {
-            if (searchContainerRef.current && !searchContainerRef.current.contains(event.target)) {
-                setIsModalOpen(false);
-            }
-        }
-        document.addEventListener("mousedown", handleClickOutside);
-        return () => {
-            document.removeEventListener("mousedown", handleClickOutside);
-        };
-    }, [searchContainerRef]);
-
-
-    const [selectedCard, setSelectedCard] = useState(null);
-    const [isOpen, setIsOpen] = useState(false);
-
-    const cardOptions = [
-        { id: 'home', src: home, alt: 'A comfortable home' },
-        { id: 'ballon', src: ballon, alt: 'A hot air balloon' },
-        { id: 'service', src: service, alt: 'Room service' }
-    ];
-
-    useEffect(() => {
-        fetch('language.json')
-            .then(res => res.json())
-            .then(data => setLanguages(data))
-    }, [])
-
-    useEffect(() => {
-        fetch('currency.json')
-            .then(res => res.json())
-            .then(data => setCurrency(data))
-    }, [])
-
-    // const [showBar, setShowBar] = useState(true);
-    // const [lastScrollY, setLastScrollY] = useState(0);
-
-    // useEffect(() => {
-    //     const handleScroll = () => {
-    //         const currentScrollY = window.scrollY;
-    //         if (currentScrollY > lastScrollY && currentScrollY > 100) {
-    //             // Scrolling down → hide
-    //             setShowBar(false);
-    //         } else {
-    //             // Scrolling up → show
-    //             setShowBar(true);
-    //         }
-    //         setLastScrollY(currentScrollY);
-    //     };
-
-    //     window.addEventListener("scroll", handleScroll);
-    //     return () => window.removeEventListener("scroll", handleScroll);
-    // }, [lastScrollY]);
 
     return (
         <div className="mb-8">
             <form className="md:hidden fixed top-0 z-50 w-full bg-white px-4">
-                <div className="flex items-center justify-center border border-gray-300 rounded-full px-5 py-3 hover:shadow-md transition-all duration-200 cursor-pointer">
+                <div className="flex items-center justify-center border border-gray-300 rounded-full px-5 py-3 hover:shadow-md          transition-all duration-200 cursor-pointer">
                     <FaSearch className="text-gray-600 mr-2 text-sm" />
-                    <input
-                        type="text"
-                        placeholder="Start your search"
-                        className="flex-grow border-none focus:outline-none text-gray-700 font-medium text-sm p-0"
-                    />
+                    <input type="text" placeholder="Start your search" className="flex-grow border-none focus:outline-none text-gray-700 font-medium text-sm p-0" />
                 </div>
             </form>
             <div className="navbar fixed md:top-0 top-[40px] z-40 w-full bg-gray-50 px-10 left-0">
@@ -228,11 +202,7 @@ const Navbar = () => {
                                     <div
                                         key={card.id}
                                         onClick={() => setSelectedCard(card.id)}
-                                        className={`p-4 border-2 rounded-xl cursor-pointer transition-all duration-200 md:h-[45vh] md:w-[35vw]
-                            ${selectedCard === card.id ? 'border-black scale-105 shadow-lg' : 'border-gray-300 hover:border-gray-400'
-                                            }
-                        `}
-                                    >
+                                        className={`p-4 border-2 rounded-xl cursor-pointer transition-all duration-200 md:h-[45vh] md:w-[35vw] ${selectedCard === card.id ? 'border-black scale-105 shadow-lg' : 'border-gray-300 hover:border-gray-400'}`}>
                                         <img src={card.src} alt={card.alt} className="w-48 h-48 object-cover rounded-md" />
                                     </div>
                                 ))}
@@ -242,8 +212,7 @@ const Navbar = () => {
                                 <form method="dialog">
                                     <button
                                         className="btn bg-black text-white hover:bg-black disabled:bg-gray-300 disabled:cursor-not-allowed"
-                                        disabled={!selectedCard}
-                                    >
+                                        disabled={!selectedCard}>
                                         Next
                                     </button>
                                 </form>
@@ -262,8 +231,7 @@ const Navbar = () => {
                             <div className="tabs tabs-border md:flex mb-20">
                                 <input
                                     type="radio" className="tab font-semibold mb-10" aria-label="
-                                    Language and region"
-                                    checked={activeTab === 'salad'} onChange={() => setActiveTab('salad')}
+                                    Language and region" checked={activeTab === 'salad'} onChange={() => setActiveTab('salad')}
                                 />
                                 <div role="tabpanel" className="tab-content bg-base-100 text-start ml-[1vw]">
                                     <div className="md:flex bg-gray-100 p-2 md:w-[33vw] rounded-2xl mb-10">
@@ -344,8 +312,6 @@ const Navbar = () => {
                                 <div className=" cursor-pointer hover:bg-gray-100 p-2 rounded mb-2"><p className="text-start ml-3">Gift cards</p></div>
                                 <p className=" text-start border-t border-gray-300 w-[calc(100%-1rem)] mx-2 mb-2"></p>
                                 <div className="cursor-pointer hover:bg-gray-100 p-2 rounded mb-2"><p className="text-start ml-3 mb-2">Log in or sign up</p></div>
-
-
                             </div>
                         )}
                     </div>
@@ -438,5 +404,4 @@ const Navbar = () => {
         </div>
     );
 };
-
 export default Navbar;
